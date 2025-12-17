@@ -1,0 +1,4 @@
+streamlit
+qr code
+gTTS
+uuid
